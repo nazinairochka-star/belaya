@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="The Lash by Anna Belaya · ресницы и брови в Орле">
 <meta property="og:description" content="Наращивание и ламинирование ресниц, оформление бровей, татуаж. Работы как есть, цена до записи. Красноармейская, 1 – у стадиона «Динамо».">
-<meta property="og:image" content="{{ссылка-сайта}}/assets/og.jpg">
+<meta property="og:image" content="https://nazinairochka-star.github.io/belaya/assets/master.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="{{ссылка-сайта}}">
@@ -36,9 +36,9 @@
   .v-page {
     --v-canvas: #f3e7e4; --v-surface: #fbf6f4;
     --v-ink: #2b292e; --v-ink-soft: #645b62;
-    --v-accent: #34313a; --v-accent-ink: #f8f0ee;
-    --v-accent-deep: #8c4b55;                          /* акцент для мелкого текста */
-    --v-font-display: "Tenor Sans", "Georgia", serif;
+    --v-accent: #c9a86a; --v-accent-ink: #2a2418;
+    --v-accent-deep: #b3925a;                          /* акцент для мелкого текста */
+    --v-font-display: "Cormorant Garamond", "Georgia", serif;
     --v-font-text: "Onest", "Segoe UI", system-ui, sans-serif;
     --v-shadow-color: 60 45 55;
     --v-e1: 0 1px 2px rgb(var(--v-shadow-color) / .08), 0 8px 22px rgb(var(--v-shadow-color) / .10);
@@ -257,6 +257,9 @@
   .zoom img { max-width: min(92vw, 40rem); max-height: 88svh; width: auto; height: auto; border-radius: var(--v-radius); box-shadow: var(--v-e2); background: var(--v-surface); cursor: zoom-out; }
   .zoom__close { position: fixed; top: max(var(--v-4), env(safe-area-inset-top)); right: var(--v-gutter); width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--v-surface); color: var(--v-ink); box-shadow: var(--v-e1); font-size: 1.4rem; line-height: 1; display: grid; place-items: center; }
 </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400</head>display=swap" rel="stylesheet">
 </head>
 <body>
 <div class="v-page">
@@ -280,10 +283,10 @@
     <section data-v-act="pin" data-v-span="2.4" aria-label="Салон бровей и ресниц">
       <div data-v-stage>
         <div class="hero-b">
-          <div class="v-fill" data-v-reveal="up" data-v-reveal-at="0 0.35">
+          <div class="v-fill">
             <picture>
-              <source media="(max-width: 700px)" srcset="assets/hero-b-m.webp">
-              <img src="assets/hero-b.webp" alt="Закрытый глаз с объёмными наращенными ресницами, макро">
+              <source media="(max-width: 700px)" srcset="assets/master.webp">
+              <img src="assets/master.webp" alt="Закрытый глаз с объёмными наращенными ресницами, макро">
             </picture>
           </div>
           <div class="hero-b__copy" data-v-cue="0 0.8 0">
@@ -522,7 +525,7 @@
   "name": "The Lash by Anna Belaya",
   "description": "Салон бровей и ресниц в Орле: объёмное наращивание и ламинирование ресниц, оформление бровей, татуаж. Работы как есть, цена названа до записи.",
   "url": "{{ссылка-сайта}}",
-  "image": "{{ссылка-сайта}}/assets/og.jpg",
+  "image": "{{ссылка-сайта}}/assets/master.webp",
   "telephone": "+79155020916",
   "priceRange": "от 1000 ₽",
   "address": { "@type": "PostalAddress", "streetAddress": "Красноармейская улица, 1", "addressLocality": "Орёл", "addressCountry": "RU" },
